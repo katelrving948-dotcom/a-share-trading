@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T12:48:44.752982+08:00",
-  "status": "等待13:00–14:00模拟窗口",
+  "updated_at": "2026-12-04T13:52:31.720262+08:00",
+  "status": "本次模拟已完成；同一交易日不重复成交",
   "assumptions": "前向模拟，每交易日13:05尝试一次；不补造历史成交。佣金万三、最低5元；卖出税费万五；双向滑点0.1%。价格限制附近保守不成交；不模拟真实排队和冲击成本。",
   "accounts": {
     "aggressive": {
@@ -12,13 +12,30 @@
       "equity": 50000,
       "holdings": [],
       "trades": [],
-      "curve": [],
-      "decisions": [],
+      "curve": [
+        {
+          "date": "2026-12-04T13:52:31.720262+08:00",
+          "equity": 50000,
+          "return_pct": 0,
+          "drawdown_pct": 0
+        },
+        {
+          "date": "2026-12-04T13:52:31.720262+08:00",
+          "equity": 50000,
+          "return_pct": 0.0,
+          "drawdown_pct": 0.0,
+          "complete": true
+        }
+      ],
+      "decisions": [
+        "没有当周已冻结候选名单，保持持仓管理，不新开仓"
+      ],
       "max_drawdown_pct": 0,
-      "return_pct": 0,
+      "return_pct": 0.0,
       "fees": 0,
-      "week_id": null,
-      "week_start_equity": 50000
+      "week_id": "2026-W49",
+      "week_start_equity": 50000,
+      "valuation_complete": true
     },
     "balanced": {
       "name": "大资金分仓模式",
@@ -28,13 +45,31 @@
       "equity": 500000,
       "holdings": [],
       "trades": [],
-      "curve": [],
-      "decisions": [],
+      "curve": [
+        {
+          "date": "2026-12-04T13:52:31.720262+08:00",
+          "equity": 500000,
+          "return_pct": 0,
+          "drawdown_pct": 0
+        },
+        {
+          "date": "2026-12-04T13:52:31.720262+08:00",
+          "equity": 500000,
+          "return_pct": 0.0,
+          "drawdown_pct": 0.0,
+          "complete": true
+        }
+      ],
+      "decisions": [
+        "没有当周已冻结候选名单，保持持仓管理，不新开仓"
+      ],
       "max_drawdown_pct": 0,
-      "return_pct": 0,
+      "return_pct": 0.0,
       "fees": 0,
-      "week_id": null,
-      "week_start_equity": 500000
+      "week_id": "2026-W49",
+      "week_start_equity": 500000,
+      "valuation_complete": true
     }
-  }
+  },
+  "last_session": "2026-12-04"
 }
