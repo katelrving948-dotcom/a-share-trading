@@ -1,10 +1,10 @@
 {
-  "plan_id": "2026-W49",
-  "week_start": "2026-11-30",
-  "week_end": "2026-12-04",
-  "generated_at": "2026-12-04 13:01:34",
+  "plan_id": "2026-W50",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-11",
+  "generated_at": "2026-12-07 22:45:53",
   "frozen": true,
-  "state": "空仓",
+  "state": "冻结执行",
   "selection_policy": "每周最多2只主选、1只备选；周内只允许撤销，不因排行变化新增股票",
   "account": {
     "equity": 51857.79,
@@ -31,7 +31,7 @@
     },
     {
       "name": "利好情景",
-      "summary": "暂未取得明确的外盘利好共振证据。",
+      "summary": "相对偏强市场：纳斯达克中国金龙、恒生指数、NYMEX原油",
       "triggers": [
         "外部利好延续",
         "A股板块资金和上涨扩散同步确认"
@@ -39,7 +39,7 @@
     },
     {
       "name": "利空情景",
-      "summary": "需跟踪事件：地缘/航道动态待确认",
+      "summary": "相对偏弱市场：道琼斯、标普500、纳斯达克100",
       "triggers": [
         "外部风险扩大",
         "A股相关板块破位或候选股相对强度转负"
@@ -54,8 +54,213 @@
     "external_event": 0.1,
     "valuation_crowding": 0.05
   },
-  "selections": [],
-  "active_count": 0,
+  "selections": [
+    {
+      "code": "600285",
+      "name": "羚锐制药",
+      "industry": "医药制造业",
+      "role": "主选",
+      "status": "等待回调",
+      "market_cap": 144.61,
+      "entry_gate": {
+        "passed": false,
+        "state": "waiting_pullback",
+        "reason": "等待回调",
+        "reference_price": null
+      },
+      "holding_plan": {
+        "style": "中小市值趋势波段",
+        "min_sessions": 3,
+        "max_sessions": 10,
+        "review_after_sessions": 3,
+        "label": "3-10个交易日",
+        "rule": "从实际买入日起计；复核日仍未恢复强势则减仓或退出，破位提前退出，到期复核，不承诺涨幅或持有到期"
+      },
+      "weekly_score": 85.0,
+      "score_components": {
+        "fundamental": 88.8,
+        "trend": 100.0,
+        "board": 67.0,
+        "external_event": 64.0,
+        "valuation_crowding": 60.57
+      },
+      "primary_board": {
+        "type": "行业",
+        "code": "sina:hangye_ZC27",
+        "name": "医药制造业",
+        "change_pct": 0.66,
+        "main_net_inflow": 11.4,
+        "recent_main_net_inflow": -8.92,
+        "positive_days": 3,
+        "history_days": 5,
+        "flow_score": 68,
+        "source": "新浪证监会行业11:30分时（主力净额按源内占比换算，约值）",
+        "trade_date": "2026-12-07",
+        "as_of": "2026-12-07 11:30",
+        "main_net_estimated": true,
+        "external_score": 64,
+        "external_confidence": "中",
+        "external_signal_count": 1,
+        "external_reasons": [
+          "纳斯达克中国金龙+2.26%"
+        ],
+        "member_count": 328,
+        "leaders": [
+          {
+            "code": "600276",
+            "name": "恒瑞医药",
+            "role": "龙头",
+            "leadership_role": "龙头",
+            "board_rank": 1,
+            "leadership_score": 86,
+            "price": 48.83,
+            "change_pct": 2.13,
+            "market_cap": 3240.94,
+            "amount": 2427915446.0,
+            "main_net": 0.0,
+            "main_net_pct": 0.0
+          },
+          {
+            "code": "000538",
+            "name": "云南白药",
+            "role": "次龙头",
+            "leadership_role": "次龙头",
+            "board_rank": 2,
+            "leadership_score": 86,
+            "price": 57.36,
+            "change_pct": 2.35,
+            "market_cap": 1023.45,
+            "amount": 890524886.0,
+            "main_net": 0.0,
+            "main_net_pct": 0.0
+          }
+        ],
+        "rotation_score": 67,
+        "rise_count": null,
+        "fall_count": null,
+        "effect": "资金流入且板块上涨",
+        "rank": 5
+      },
+      "fundamental_score": 88.8,
+      "fundamental_evidence": {
+        "report_date": "2026-09-30",
+        "notice_date": "2026-10-30",
+        "source": "东方财富财务指标 API",
+        "summary": "2026-09-30财务指标，公告/更新日2026-10-30；来源：东方财富财务指标 API；新闻未计分",
+        "risk_note": "未触发财务量化警示，仍需核验公告"
+      },
+      "financial_risk": {
+        "hard_block": false,
+        "risks": [],
+        "warnings": [
+          "综合快讯未匹配到直接风险，不等于交易所公告已完整核验"
+        ],
+        "balance_sheet": {
+          "code": "600285",
+          "available": true,
+          "data_source": "东方财富资产负债表 API",
+          "report_date": "2026-09-30",
+          "notice_date": "2026-10-30",
+          "debt_asset_ratio": 43.35,
+          "current_ratio": 122.82,
+          "total_assets": 61.75,
+          "total_liabilities": 26.77,
+          "monetary_funds": 7.62,
+          "accounts_receivable": 6.68,
+          "inventory": 3.63
+        },
+        "matched_news": [],
+        "evidence_boundary": "财务指标和资产负债表来自东方财富已披露数据；减持、质押、解禁和监管事项仍需以交易所/公司公告复核。"
+      },
+      "weekly_trend": {
+        "available": true,
+        "as_of": "2026-12-07",
+        "qualified": true,
+        "trend_qualified": true,
+        "pullback_plan": {
+          "version": 1,
+          "formed_on": "2026-12-07",
+          "support_low": 23.41,
+          "support_high": 24.14,
+          "anchor_high": 25.8,
+          "anchor_atr": 0.7321428571428569,
+          "stop_price": 23.12,
+          "max_entry_price": 24.51,
+          "valid_sessions": 5,
+          "state": "waiting_pullback",
+          "touched_on": null,
+          "confirmed_on": null,
+          "elapsed_sessions": 0,
+          "as_of": "2026-12-07"
+        },
+        "trend_score": 100.0,
+        "close": 25.5,
+        "ma20": 23.77,
+        "ma60": 21.5,
+        "atr": 0.732,
+        "atr_pct": 2.87,
+        "return_20_pct": 9.58,
+        "benchmark_return_20_pct": -1.53,
+        "relative_strength_pct": 11.11,
+        "extension_pct": 7.26,
+        "overextended": false,
+        "checks": {
+          "above_ma20": true,
+          "ma20_above_ma60": true,
+          "ma20_rising": true,
+          "relative_strength_positive": true
+        },
+        "entry_zone": {
+          "low": 23.41,
+          "high": 24.51
+        },
+        "max_chase_price": 24.51,
+        "stop_price": 23.12,
+        "stop_distance_pct": 3.51,
+        "take_profit": [
+          {
+            "name": "第一止盈",
+            "price": 25.22,
+            "sell_fraction": "1/3",
+            "risk_reward": 1.5
+          },
+          {
+            "name": "第二止盈",
+            "price": 26.06,
+            "sell_fraction": "1/3",
+            "risk_reward": 2.5
+          }
+        ],
+        "time_stop": "5个交易日未出现相对强势，减仓或退出",
+        "trailing_rule": "剩余仓位按10日线、前低或周线结构跟踪；止损不得下移",
+        "reasons": [
+          "结构止损距离3.5%不在4%-7%范围"
+        ]
+      },
+      "position_plan": {
+        "quantity": 100,
+        "estimated_value": 2451.0,
+        "position_pct": 4.73,
+        "planned_loss": 139.0,
+        "risk_budget": 300.0,
+        "reference_price": 24.51,
+        "minimum_quantity": 100,
+        "per_share_risk": 1.39,
+        "executable": false,
+        "reasons": [
+          "等待回调"
+        ],
+        "formula": "按最新复核价（缺失时用买入上限）计算，单笔风险不超账户0.6%，受单股、总仓和现金上限约束；科创板至少200股"
+      },
+      "invalidation": [
+        "跌破结构止损",
+        "板块趋势或相对强度转弱",
+        "重大公告或国际事件破坏核心逻辑"
+      ],
+      "t_rule": "默认关闭；仅已有底仓可用20%-30%做T，不扩大总仓，不在周熔断后操作"
+    }
+  ],
+  "active_count": 1,
   "strategy_version": "fundamental-trend-pullback-v1",
   "execution_note": "基本面原始及行业分均≥60、上升趋势、回调企稳必须同时满足，再复核实时价格和账户风险；股数是目标上限，不是追加量。持仓期限从实际买入日起计，破位提前退出。"
 }
