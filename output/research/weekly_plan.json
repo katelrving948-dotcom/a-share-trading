@@ -2,7 +2,7 @@
   "plan_id": "2026-W52",
   "week_start": "2026-12-21",
   "week_end": "2026-12-25",
-  "generated_at": "2026-12-21 19:33:29",
+  "generated_at": "2026-12-22 19:02:06",
   "frozen": true,
   "state": "冻结执行",
   "selection_policy": "每周最多2只主选、1只备选；周内只允许撤销，不因排行变化新增股票",
@@ -39,7 +39,7 @@
     },
     {
       "name": "利空情景",
-      "summary": "相对偏弱市场：COMEX黄金",
+      "summary": "相对偏弱市场：纳斯达克中国金龙、COMEX黄金、COMEX铜",
       "triggers": [
         "外部风险扩大",
         "A股相关板块破位或候选股相对强度转负"
@@ -61,7 +61,7 @@
       "industry": "化学原料和化学制",
       "role": "主选",
       "status": "等待回调",
-      "market_cap": 1256.22,
+      "market_cap": 1256.75,
       "entry_gate": {
         "passed": false,
         "state": "waiting_pullback",
@@ -76,27 +76,27 @@
         "label": "5-20个交易日",
         "rule": "从实际买入日起计；复核日仍未恢复强势则减仓或退出，破位提前退出，到期复核，不承诺涨幅或持有到期"
       },
-      "weekly_score": 89.11,
+      "weekly_score": 85.43,
       "score_components": {
-        "fundamental": 95.1,
-        "trend": 99.06,
-        "board": 82.0,
+        "fundamental": 93.7,
+        "trend": 95.3,
+        "board": 70.0,
         "external_event": 50.0,
-        "valuation_crowding": 81.05
+        "valuation_crowding": 77.27
       },
       "primary_board": {
         "type": "行业",
         "code": "sina:hangye_ZC26",
         "name": "化学原料和化学制",
-        "change_pct": 1.09,
-        "main_net_inflow": 17.52,
-        "recent_main_net_inflow": 40.4,
+        "change_pct": -0.3,
+        "main_net_inflow": 4.41,
+        "recent_main_net_inflow": 46.39,
         "positive_days": 5,
         "history_days": 5,
-        "flow_score": 82,
+        "flow_score": 70,
         "source": "新浪证监会行业11:30分时（主力净额按源内占比换算，约值）",
-        "trade_date": "2026-12-21",
-        "as_of": "2026-12-21 11:30",
+        "trade_date": "2026-12-22",
+        "as_of": "2026-12-22 11:30",
         "main_net_estimated": true,
         "external_score": 50,
         "external_confidence": "低",
@@ -105,41 +105,41 @@
         "member_count": 390,
         "leaders": [
           {
-            "code": "688585",
-            "name": "上纬新材",
+            "code": "300741",
+            "name": "华宝股份",
             "role": "龙头",
             "leadership_role": "龙头",
             "board_rank": 1,
-            "leadership_score": 92,
-            "price": 177.91,
-            "change_pct": 3.44,
-            "market_cap": 717.62,
-            "amount": 1225287647.0,
-            "main_net": 1.37,
-            "main_net_pct": 11.18
+            "leadership_score": 85,
+            "price": 24.0,
+            "change_pct": 7.19,
+            "market_cap": 147.81,
+            "amount": 845074894.0,
+            "main_net": 0.0,
+            "main_net_pct": 0.0
           },
           {
-            "code": "000525",
-            "name": "红太阳",
+            "code": "688585",
+            "name": "上纬新材",
             "role": "次龙头",
             "leadership_role": "次龙头",
             "board_rank": 2,
-            "leadership_score": 88,
-            "price": 5.51,
-            "change_pct": 9.98,
-            "market_cap": 71.79,
-            "amount": 1002289837.55,
-            "main_net": 2.39,
-            "main_net_pct": 23.85
+            "leadership_score": 84,
+            "price": 177.92,
+            "change_pct": 0.01,
+            "market_cap": 717.66,
+            "amount": 1297388039.0,
+            "main_net": 0.0,
+            "main_net_pct": 0.0
           }
         ],
-        "rotation_score": 82,
+        "rotation_score": 70,
         "rise_count": null,
         "fall_count": null,
-        "effect": "资金流入且板块上涨",
-        "rank": 7
+        "effect": "资金流入但价格未确认",
+        "rank": 6
       },
-      "fundamental_score": 95.1,
+      "fundamental_score": 93.7,
       "fundamental_evidence": {
         "report_date": "2026-09-30",
         "notice_date": "2026-10-30",
@@ -172,7 +172,7 @@
       },
       "weekly_trend": {
         "available": true,
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-22",
         "qualified": true,
         "trend_qualified": true,
         "pullback_plan": {
@@ -188,19 +188,19 @@
           "state": "waiting_pullback",
           "touched_on": null,
           "confirmed_on": null,
-          "elapsed_sessions": 0,
-          "as_of": "2026-12-21"
+          "elapsed_sessions": 1,
+          "as_of": "2026-12-22"
         },
-        "trend_score": 99.06,
-        "close": 23.74,
-        "ma20": 23.19,
-        "ma60": 22.87,
-        "atr": 0.523,
-        "atr_pct": 2.2,
-        "return_20_pct": 10.26,
-        "benchmark_return_20_pct": 0.74,
-        "relative_strength_pct": 9.53,
-        "extension_pct": 2.36,
+        "trend_score": 95.3,
+        "close": 23.75,
+        "ma20": 23.27,
+        "ma60": 22.85,
+        "atr": 0.515,
+        "atr_pct": 2.17,
+        "return_20_pct": 7.47,
+        "benchmark_return_20_pct": -0.18,
+        "relative_strength_pct": 7.65,
+        "extension_pct": 2.04,
         "overextended": false,
         "checks": {
           "above_ma20": true,
@@ -262,13 +262,11 @@
       "name": "合合信息",
       "industry": "软件和信息技术服",
       "role": "主选",
-      "status": "等待回调",
+      "status": "撤销",
       "market_cap": 191.31,
       "entry_gate": {
         "passed": false,
-        "state": "waiting_pullback",
-        "reason": "等待回调",
-        "reference_price": null
+        "reason": "候选数据不可用"
       },
       "holding_plan": {
         "style": "中小市值趋势波段",
@@ -462,10 +460,11 @@
         "板块趋势或相对强度转弱",
         "重大公告或国际事件破坏核心逻辑"
       ],
-      "t_rule": "默认关闭；仅已有底仓可用20%-30%做T，不扩大总仓，不在周熔断后操作"
+      "t_rule": "默认关闭；仅已有底仓可用20%-30%做T，不扩大总仓，不在周熔断后操作",
+      "withdraw_reason": "本周更新中已无法取得候选数据或硬性资格失效"
     }
   ],
-  "active_count": 2,
+  "active_count": 1,
   "strategy_version": "fundamental-trend-pullback-v1",
   "execution_note": "基本面原始及行业分均≥60、上升趋势、回调企稳必须同时满足，再复核实时价格和账户风险；股数是目标上限，不是追加量。持仓期限从实际买入日起计，破位提前退出。"
 }
