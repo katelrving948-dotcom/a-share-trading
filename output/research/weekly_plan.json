@@ -2,7 +2,7 @@
   "plan_id": "2026-W52",
   "week_start": "2026-12-21",
   "week_end": "2026-12-25",
-  "generated_at": "2026-12-23 19:12:46",
+  "generated_at": "2026-12-25 19:22:36",
   "frozen": true,
   "state": "冻结执行",
   "selection_policy": "每周最多2只主选、1只备选；周内只允许撤销，不因排行变化新增股票",
@@ -31,7 +31,7 @@
     },
     {
       "name": "利好情景",
-      "summary": "相对偏强市场：纳斯达克中国金龙、恒生指数、COMEX黄金",
+      "summary": "相对偏强市场：道琼斯、标普500、纳斯达克100",
       "triggers": [
         "外部利好延续",
         "A股板块资金和上涨扩散同步确认"
@@ -39,7 +39,7 @@
     },
     {
       "name": "利空情景",
-      "summary": "相对偏弱市场：道琼斯、标普500、纳斯达克100",
+      "summary": "相对偏弱市场：NYMEX原油",
       "triggers": [
         "外部风险扩大",
         "A股相关板块破位或候选股相对强度转负"
@@ -61,7 +61,7 @@
       "industry": "化学原料和化学制",
       "role": "主选",
       "status": "等待回调",
-      "market_cap": 1264.69,
+      "market_cap": 1247.22,
       "entry_gate": {
         "passed": false,
         "state": "waiting_pullback",
@@ -76,27 +76,27 @@
         "label": "5-20个交易日",
         "rule": "从实际买入日起计；复核日仍未恢复强势则减仓或退出，破位提前退出，到期复核，不承诺涨幅或持有到期"
       },
-      "weekly_score": 84.78,
+      "weekly_score": 86.17,
       "score_components": {
-        "fundamental": 85.1,
-        "trend": 98.37,
-        "board": 81.0,
+        "fundamental": 95.1,
+        "trend": 96.1,
+        "board": 66.0,
         "external_event": 50.0,
-        "valuation_crowding": 81.53
+        "valuation_crowding": 88.09
       },
       "primary_board": {
         "type": "行业",
         "code": "sina:hangye_ZC26",
         "name": "化学原料和化学制",
-        "change_pct": -0.38,
-        "main_net_inflow": 12.06,
-        "recent_main_net_inflow": 39.63,
+        "change_pct": -0.86,
+        "main_net_inflow": 6.15,
+        "recent_main_net_inflow": 43.29,
         "positive_days": 4,
         "history_days": 5,
-        "flow_score": 81,
+        "flow_score": 66,
         "source": "新浪证监会行业11:30分时（主力净额按源内占比换算，约值）",
-        "trade_date": "2026-12-23",
-        "as_of": "2026-12-23 11:30",
+        "trade_date": "2026-12-25",
+        "as_of": "2026-12-25 11:30",
         "main_net_estimated": true,
         "external_score": 50,
         "external_confidence": "低",
@@ -105,41 +105,41 @@
         "member_count": 390,
         "leaders": [
           {
-            "code": "603650",
-            "name": "彤程新材",
+            "code": "603906",
+            "name": "龙蟠科技",
             "role": "龙头",
             "leadership_role": "龙头",
             "board_rank": 1,
-            "leadership_score": 96,
-            "price": 49.51,
-            "change_pct": 7.3,
-            "market_cap": 338.73,
-            "amount": 1818414650.0,
-            "main_net": 4.7,
-            "main_net_pct": 25.82
+            "leadership_score": 93,
+            "price": 14.91,
+            "change_pct": 10.04,
+            "market_cap": 117.95,
+            "amount": 781408863.0,
+            "main_net": 2.62,
+            "main_net_pct": 33.47
           },
           {
-            "code": "000792",
-            "name": "盐湖股份",
+            "code": "600096",
+            "name": "云天化",
             "role": "次龙头",
             "leadership_role": "次龙头",
             "board_rank": 2,
-            "leadership_score": 87,
-            "price": 23.9,
-            "change_pct": 0.63,
-            "market_cap": 1264.69,
-            "amount": 857524276.12,
-            "main_net": 0.51,
-            "main_net_pct": 5.98
+            "leadership_score": 85,
+            "price": 27.4,
+            "change_pct": 1.86,
+            "market_cap": 499.5,
+            "amount": 370127881.0,
+            "main_net": 0.24,
+            "main_net_pct": 6.59
           }
         ],
-        "rotation_score": 81,
+        "rotation_score": 66,
         "rise_count": null,
         "fall_count": null,
         "effect": "资金流入但价格未确认",
-        "rank": 5
+        "rank": 8
       },
-      "fundamental_score": 85.1,
+      "fundamental_score": 95.1,
       "fundamental_evidence": {
         "report_date": "2026-09-30",
         "notice_date": "2026-10-30",
@@ -172,7 +172,7 @@
       },
       "weekly_trend": {
         "available": true,
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-25",
         "qualified": true,
         "trend_qualified": true,
         "pullback_plan": {
@@ -188,19 +188,19 @@
           "state": "waiting_pullback",
           "touched_on": null,
           "confirmed_on": null,
-          "elapsed_sessions": 2,
-          "as_of": "2026-12-23"
+          "elapsed_sessions": 4,
+          "as_of": "2026-12-25"
         },
-        "trend_score": 98.37,
-        "close": 23.9,
-        "ma20": 23.38,
-        "ma60": 22.83,
-        "atr": 0.516,
-        "atr_pct": 2.16,
-        "return_20_pct": 9.99,
-        "benchmark_return_20_pct": 0.8,
-        "relative_strength_pct": 9.19,
-        "extension_pct": 2.21,
+        "trend_score": 96.1,
+        "close": 23.57,
+        "ma20": 23.53,
+        "ma60": 22.81,
+        "atr": 0.5,
+        "atr_pct": 2.12,
+        "return_20_pct": 4.11,
+        "benchmark_return_20_pct": -3.94,
+        "relative_strength_pct": 8.05,
+        "extension_pct": 0.16,
         "overextended": false,
         "checks": {
           "above_ma20": true,
