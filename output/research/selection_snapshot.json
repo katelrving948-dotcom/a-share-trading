@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25 19:22:36",
-  "signal_date": "2026-12-25",
+  "generated_at": "2026-12-28 20:51:56",
+  "signal_date": "2026-12-28",
   "selection_weights": {
     "fundamental": 0.666667,
     "technical": 0.0,
@@ -9,129 +9,151 @@
   },
   "rows": [
     {
-      "code": "002532",
+      "code": "000792",
       "rank": 1,
-      "selection_score": 93.4,
+      "selection_score": 95.07,
       "components": {
         "fundamental": 95.1,
         "technical": 0.0,
-        "board": 80.0,
+        "board": 90.0,
         "morning_fund": 100.0
       }
     },
     {
-      "code": "600999",
+      "code": "605117",
       "rank": 2,
-      "selection_score": 93.37,
+      "selection_score": 94.5,
+      "components": {
+        "fundamental": 93.0,
+        "technical": 0.0,
+        "board": 95.0,
+        "morning_fund": 100.0
+      }
+    },
+    {
+      "code": "603986",
+      "rank": 3,
+      "selection_score": 93.23,
+      "components": {
+        "fundamental": 95.1,
+        "technical": 0.0,
+        "board": 79.0,
+        "morning_fund": 100.0
+      }
+    },
+    {
+      "code": "000933",
+      "rank": 4,
+      "selection_score": 92.53,
       "components": {
         "fundamental": 95.8,
         "technical": 0.0,
-        "board": 77.0,
+        "board": 72.0,
         "morning_fund": 100.0
       }
     },
     {
-      "code": "000792",
-      "rank": 3,
-      "selection_score": 91.07,
+      "code": "688110",
+      "rank": 5,
+      "selection_score": 92.05,
       "components": {
-        "fundamental": 95.1,
+        "fundamental": 93.33,
         "technical": 0.0,
-        "board": 66.0,
+        "board": 79.0,
         "morning_fund": 100.0
       }
     },
     {
-      "code": "600919",
-      "rank": 4,
-      "selection_score": 90.93,
+      "code": "688766",
+      "rank": 6,
+      "selection_score": 90.41,
       "components": {
-        "fundamental": 87.4,
+        "fundamental": 90.86,
         "technical": 0.0,
-        "board": 96.0,
+        "board": 79.0,
         "morning_fund": 100.0
       }
     },
     {
       "code": "603268",
-      "rank": 5,
-      "selection_score": 90.07,
+      "rank": 7,
+      "selection_score": 90.23,
       "components": {
         "fundamental": 91.6,
         "technical": 0.0,
-        "board": 74.0,
+        "board": 75.0,
         "morning_fund": 100.0
       }
     },
     {
-      "code": "000807",
-      "rank": 6,
-      "selection_score": 89.13,
-      "components": {
-        "fundamental": 88.7,
-        "technical": 0.0,
-        "board": 80.0,
-        "morning_fund": 100.0
-      }
-    },
-    {
-      "code": "000426",
-      "rank": 7,
-      "selection_score": 86.67,
-      "components": {
-        "fundamental": 93.0,
-        "technical": 0.0,
-        "board": 48.0,
-        "morning_fund": 100.0
-      }
-    },
-    {
-      "code": "300573",
+      "code": "688002",
       "rank": 8,
-      "selection_score": 85.53,
+      "selection_score": 89.23,
       "components": {
-        "fundamental": 88.8,
+        "fundamental": 89.09,
         "technical": 0.0,
-        "board": 58.0,
+        "board": 79.0,
         "morning_fund": 100.0
       }
     },
     {
-      "code": "601995",
+      "code": "002738",
       "rank": 9,
-      "selection_score": 85.3,
+      "selection_score": 87.9,
       "components": {
-        "fundamental": 83.7,
+        "fundamental": 83.1,
         "technical": 0.0,
-        "board": 77.0,
+        "board": 95.0,
         "morning_fund": 100.0
       }
     },
     {
-      "code": "002466",
+      "code": "002532",
       "rank": 10,
-      "selection_score": 84.87,
+      "selection_score": 87.07,
       "components": {
-        "fundamental": 82.3,
+        "fundamental": 87.6,
         "technical": 0.0,
-        "board": 80.0,
+        "board": 72.0,
         "morning_fund": 100.0
       }
     },
     {
-      "code": "600176",
+      "code": "600989",
       "rank": 11,
-      "selection_score": 84.67,
+      "selection_score": 85.07,
       "components": {
-        "fundamental": 83.5,
+        "fundamental": 80.1,
         "technical": 0.0,
-        "board": 74.0,
+        "board": 90.0,
+        "morning_fund": 100.0
+      }
+    },
+    {
+      "code": "300438",
+      "rank": 12,
+      "selection_score": 84.57,
+      "components": {
+        "fundamental": 78.1,
+        "technical": 0.0,
+        "board": 95.0,
+        "morning_fund": 100.0
+      }
+    },
+    {
+      "code": "600309",
+      "rank": 13,
+      "selection_score": 84.27,
+      "components": {
+        "fundamental": 78.9,
+        "technical": 0.0,
+        "board": 90.0,
         "morning_fund": 100.0
       }
     },
     {
       "code": "300432",
-      "rank": 12,
+      "rank": 14,
       "selection_score": 83.67,
       "components": {
         "fundamental": 86.0,
@@ -141,91 +163,69 @@
       }
     },
     {
-      "code": "600926",
-      "rank": 13,
-      "selection_score": 80.05,
-      "components": {
-        "fundamental": 76.7,
-        "technical": 0.0,
-        "board": 96.0,
-        "morning_fund": 77.5
-      }
-    },
-    {
-      "code": "000960",
-      "rank": 14,
-      "selection_score": 79.67,
-      "components": {
-        "fundamental": 74.5,
-        "technical": 0.0,
-        "board": 80.0,
-        "morning_fund": 100.0
-      }
-    },
-    {
-      "code": "600938",
+      "code": "000893",
       "rank": 15,
-      "selection_score": 79.13,
-      "components": {
-        "fundamental": 93.7,
-        "technical": 0.0,
-        "board": 0.0,
-        "morning_fund": 100.0
-      }
-    },
-    {
-      "code": "002558",
-      "rank": 16,
-      "selection_score": 78.6,
-      "components": {
-        "fundamental": 79.4,
-        "technical": 0.0,
-        "board": 54.0,
-        "morning_fund": 100.0
-      }
-    },
-    {
-      "code": "603259",
-      "rank": 17,
-      "selection_score": 77.73,
-      "components": {
-        "fundamental": 91.6,
-        "technical": 0.0,
-        "board": 0.0,
-        "morning_fund": 100.0
-      }
-    },
-    {
-      "code": "600909",
-      "rank": 18,
-      "selection_score": 77.7,
-      "components": {
-        "fundamental": 72.3,
-        "technical": 0.0,
-        "board": 77.0,
-        "morning_fund": 100.0
-      }
-    },
-    {
-      "code": "002142",
-      "rank": 19,
-      "selection_score": 76.67,
-      "components": {
-        "fundamental": 66.0,
-        "technical": 0.0,
-        "board": 96.0,
-        "morning_fund": 100.0
-      }
-    },
-    {
-      "code": "601899",
-      "rank": 20,
-      "selection_score": 76.67,
+      "selection_score": 83.67,
       "components": {
         "fundamental": 78.0,
         "technical": 0.0,
-        "board": 48.0,
+        "board": 90.0,
         "morning_fund": 100.0
+      }
+    },
+    {
+      "code": "000155",
+      "rank": 16,
+      "selection_score": 82.37,
+      "components": {
+        "fundamental": 81.8,
+        "technical": 0.0,
+        "board": 67.0,
+        "morning_fund": 100.0
+      }
+    },
+    {
+      "code": "600026",
+      "rank": 17,
+      "selection_score": 81.0,
+      "components": {
+        "fundamental": 96.5,
+        "technical": 0.0,
+        "board": 0.0,
+        "morning_fund": 100.0
+      }
+    },
+    {
+      "code": "000603",
+      "rank": 18,
+      "selection_score": 80.07,
+      "components": {
+        "fundamental": 95.1,
+        "technical": 0.0,
+        "board": 0.0,
+        "morning_fund": 100.0
+      }
+    },
+    {
+      "code": "300573",
+      "rank": 19,
+      "selection_score": 75.2,
+      "components": {
+        "fundamental": 73.8,
+        "technical": 0.0,
+        "board": 56.0,
+        "morning_fund": 100.0
+      }
+    },
+    {
+      "code": "601225",
+      "rank": 20,
+      "selection_score": 71.31,
+      "components": {
+        "fundamental": 89.5,
+        "technical": 0.0,
+        "board": 0.0,
+        "morning_fund": 69.85
       }
     }
   ]
