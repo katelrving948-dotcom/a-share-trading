@@ -2,7 +2,7 @@
   "plan_id": "2026-W53",
   "week_start": "2026-12-28",
   "week_end": "2027-01-01",
-  "generated_at": "2026-12-30 19:36:13",
+  "generated_at": "2026-12-31 19:58:46",
   "frozen": true,
   "state": "冻结执行",
   "selection_policy": "每周最多2只主选、1只备选；周内只允许撤销，不因排行变化新增股票",
@@ -31,7 +31,7 @@
     },
     {
       "name": "利好情景",
-      "summary": "相对偏强市场：恒生指数、COMEX铜",
+      "summary": "相对偏强市场：恒生指数、NYMEX原油、COMEX黄金",
       "triggers": [
         "外部利好延续",
         "A股板块资金和上涨扩散同步确认"
@@ -61,12 +61,12 @@
       "industry": "化学原料和化学制",
       "role": "主选",
       "status": "撤销",
-      "market_cap": 1274.74,
+      "market_cap": 1320.78,
       "entry_gate": {
         "passed": false,
         "state": "confirmed",
-        "reason": "日K企稳信号最早下一交易日执行",
-        "reference_price": null
+        "reason": "当前价格不在允许买入区，继续等待",
+        "reference_price": 24.96
       },
       "holding_plan": {
         "style": "趋势波段",
@@ -76,70 +76,16 @@
         "label": "5-20个交易日",
         "rule": "从实际买入日起计；复核日仍未恢复强势则减仓或退出，破位提前退出，到期复核，不承诺涨幅或持有到期"
       },
-      "weekly_score": 87.78,
+      "weekly_score": 74.26,
       "score_components": {
-        "fundamental": 90.81,
-        "trend": 96.55,
-        "board": 89.0,
+        "fundamental": 89.1,
+        "trend": 100.0,
+        "board": 0.0,
         "external_event": 50.0,
-        "valuation_crowding": 82.78
+        "valuation_crowding": 72.41
       },
-      "primary_board": {
-        "type": "行业",
-        "code": "sina:hangye_ZC26",
-        "name": "化学原料和化学制",
-        "change_pct": -0.74,
-        "main_net_inflow": 14.4,
-        "recent_main_net_inflow": 36.21,
-        "positive_days": 4,
-        "history_days": 5,
-        "flow_score": 89,
-        "source": "新浪证监会行业11:30分时（主力净额按源内占比换算，约值）",
-        "trade_date": "2026-12-30",
-        "as_of": "2026-12-30 11:30",
-        "main_net_estimated": true,
-        "external_score": 50,
-        "external_confidence": "低",
-        "external_signal_count": 0,
-        "external_reasons": [],
-        "member_count": 390,
-        "leaders": [
-          {
-            "code": "603026",
-            "name": "石大胜华",
-            "role": "龙头",
-            "leadership_role": "龙头",
-            "board_rank": 1,
-            "leadership_score": 93,
-            "price": 48.35,
-            "change_pct": 10.01,
-            "market_cap": 112.51,
-            "amount": 1010066186.0,
-            "main_net": 1.57,
-            "main_net_pct": 15.59
-          },
-          {
-            "code": "301292",
-            "name": "海科新源",
-            "role": "次龙头",
-            "leadership_role": "次龙头",
-            "board_rank": 2,
-            "leadership_score": 92,
-            "price": 45.32,
-            "change_pct": 19.99,
-            "market_cap": 100.97,
-            "amount": 1131782007.68,
-            "main_net": 2.34,
-            "main_net_pct": 20.68
-          }
-        ],
-        "rotation_score": 89,
-        "rise_count": null,
-        "fall_count": null,
-        "effect": "资金流入但价格未确认",
-        "rank": 3
-      },
-      "fundamental_score": 90.81,
+      "primary_board": null,
+      "fundamental_score": 89.1,
       "fundamental_evidence": {
         "report_date": "2026-09-30",
         "notice_date": "2026-10-30",
@@ -172,7 +118,7 @@
       },
       "weekly_trend": {
         "available": true,
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "qualified": true,
         "trend_qualified": true,
         "pullback_plan": {
@@ -188,19 +134,19 @@
           "state": "confirmed",
           "touched_on": "2026-12-29",
           "confirmed_on": "2026-12-30",
-          "elapsed_sessions": 2,
-          "as_of": "2026-12-30"
+          "elapsed_sessions": 3,
+          "as_of": "2026-12-31"
         },
-        "trend_score": 96.55,
-        "close": 24.09,
-        "ma20": 23.66,
-        "ma60": 22.83,
-        "atr": 0.527,
-        "atr_pct": 2.19,
-        "return_20_pct": 5.2,
-        "benchmark_return_20_pct": -3.08,
-        "relative_strength_pct": 8.28,
-        "extension_pct": 1.82,
+        "trend_score": 100.0,
+        "close": 24.96,
+        "ma20": 23.76,
+        "ma60": 22.84,
+        "atr": 0.566,
+        "atr_pct": 2.27,
+        "return_20_pct": 8.52,
+        "benchmark_return_20_pct": -1.83,
+        "relative_strength_pct": 10.35,
+        "extension_pct": 5.06,
         "overextended": false,
         "checks": {
           "above_ma20": true,
@@ -237,21 +183,23 @@
       },
       "position_plan": {
         "quantity": 100,
-        "estimated_value": 2405.0,
-        "position_pct": 4.64,
-        "planned_loss": 89.0,
+        "estimated_value": 2496.0,
+        "position_pct": 4.81,
+        "planned_loss": 180.0,
         "risk_budget": 300.0,
-        "reference_price": 24.05,
+        "reference_price": 24.96,
         "minimum_quantity": 100,
-        "per_share_risk": 0.89,
+        "per_share_risk": 1.8,
         "executable": false,
         "reasons": [
-          "日K企稳信号最早下一交易日执行",
+          "当前价格不在允许买入区，继续等待",
+          "板块周度确认不足55分",
           "本周已撤销的计划不重新启用"
         ],
         "formula": "按最新复核价（缺失时用买入上限）计算，单笔风险不超账户0.6%，受单股、总仓和现金上限约束；科创板至少200股"
       },
       "invalidation": [
+        "板块周度确认不足55分",
         "跌破结构止损",
         "板块趋势或相对强度转弱",
         "重大公告或国际事件破坏核心逻辑"
